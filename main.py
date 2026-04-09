@@ -1,15 +1,25 @@
 raw_x = input("Введите первое число: ").strip()
+operation_calculate = input("Введите операцию: ").strip()
 raw_y = input("Введите второе число: ").strip()
 
-# Проверка на валидность
-# Строки должны состоять из не более 1 точки и хотя бы из 1 цифры.
-if ...:
+if (
+    len(raw_x) == 0 or
+    not raw_x.replace(".", "").isdigit() or
+    raw_x.count(".") > 1
+):
     print("Невалидное значение первого числа.")
-elif ...:
+elif (
+    len(raw_y) == 0 or
+    not raw_y.replace(".", "").isdigit() or
+    raw_y.count(".") > 1
+):
     print("Невалидное значение второго числа.")
+elif (
+    operation_calculate not in ("*", "+", "/", "-", "//", "%", "sqrt")
+):
+    print("Невалидный оператор.")
 else:
     x = float(raw_x)
-    operation_calculate = input("Введите операцию: ").strip()
     y = float(raw_y)
     if len(operation_calculate) == 0:
         print("Оператор не был введён.")
@@ -53,26 +63,3 @@ else:
                 print(result)
         else:
             print("Неподдерживаемая команда.")
-
-# # Пример списка.
-#
-# # Взаимодействие с консолью.
-# input()
-# print()
-#
-# # Преобразование типов.
-# float()
-# int()
-# str()
-# bool()
-#
-# x = "*"
-# y = (x == "" or 100 < 10)
-# print(y)
-
-# Операции со строками.
-
-
-# Коллекции данных.
-
-
